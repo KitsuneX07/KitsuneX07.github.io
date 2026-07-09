@@ -128,9 +128,11 @@ async function processBangumiData(data: any, status: string) {
 				genre: item.subject?.tags
 					? item.subject.tags.slice(0, 3).map((tag: any) => tag.name)
 					: ["Unknown"],
-        studio: studio,
-        link: item.subject?.id ? `https://bgm.tv/subject/${item.subject.id}` : "#",
-        progress: progress,
+				studio: studio,
+				link: item.subject?.id
+					? `https://bgm.tv/subject/${item.subject.id}`
+					: "#",
+				progress: progress,
 				totalEpisodes: totalEpisodes,
 				startDate: item.subject?.date || "",
 				endDate: item.subject?.date || "",
